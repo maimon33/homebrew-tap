@@ -5,6 +5,11 @@ class Threads < Formula
   sha256 "b42519507d72ac88b7e27fc54d0d50befea091436285c1c9fe43d1ec058db9d7"
   license "MIT"
 
+  bottle do
+    root_url "https://github.com/maimon33/threads/releases/download/v0.1.0"
+    sha256 cellar: :any_skip_relocation, all: "4920407c324763a2ee435532fe6b77829b17ebe01c0a371e18aa07416969b584"
+  end
+
   depends_on :macos
 
   def install
